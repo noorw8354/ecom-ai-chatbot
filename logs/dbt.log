@@ -1,0 +1,43 @@
+[0m12:36:52.609690 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020A02AEAED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020A02AF5CD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020A018C1390>]}
+
+
+============================== 12:36:52.908181 | 5a058b72-1f53-4d4f-92bd-67ab433589d0 ==============================
+[0m12:36:52.908181 [info ] [MainThread]: Running with dbt=1.11.10
+[0m12:36:52.923663 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Majeed Toorie\\.dbt', 'indirect_selection': 'eager', 'invocation_command': 'dbt init dbt_project', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m12:36:54.961155 [debug] [MainThread]: Starter project path: D:\ecom-ai-chatbot\venv\Lib\site-packages\dbt\include\starter_project
+[0m12:36:55.330518 [info ] [MainThread]: 
+Your new dbt project "dbt_project" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m12:36:55.330518 [info ] [MainThread]: Setting up your profile.
+[0m12:37:42.067059 [debug] [MainThread]: Command `dbt init` succeeded at 12:37:42.067059 after 49.97 seconds
+[0m12:37:42.067059 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020A02AEADD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020A7ACFA8D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020A02C845D0>]}
+[0m12:37:42.067059 [debug] [MainThread]: Flushing usage events
+[0m12:37:43.632344 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:22:48.315998 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002368A232210>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002368A14AD10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002368A2325D0>]}
+
+
+============================== 13:22:48.347432 | 183baea8-7765-4bdd-a9b5-89dd4be6486b ==============================
+[0m13:22:48.347432 [info ] [MainThread]: Running with dbt=1.11.10
+[0m13:22:48.347432 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Majeed Toorie\\.dbt', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt run', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m13:22:48.362874 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path D:\ecom-ai-chatbot\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m13:22:48.362874 [debug] [MainThread]: Command `dbt run` failed at 13:22:48.362874 after 0.16 seconds
+[0m13:22:48.362874 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002368A157910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002368A155150>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002368A157F50>]}
+[0m13:22:48.362874 [debug] [MainThread]: Flushing usage events
+[0m13:22:49.666519 [debug] [MainThread]: An error was encountered while trying to flush usage events
